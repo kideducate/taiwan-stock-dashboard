@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-08T18:57:23.312513",
+  "fetched_at": "2026-12-09T21:33:06.564935",
   "data": {
-    "value": 21.81,
-    "change": -1.45,
-    "change_pct": -6.23,
+    "value": 20.73,
+    "change": -1.1,
+    "change_pct": -5.04,
     "level": "緊張",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "live"
   }
 }
