@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-29T15:21:12.899950",
+  "fetched_at": "2026-12-30T14:39:06.699819",
   "data": {
-    "value": 15.54,
-    "change": 0.11,
-    "change_pct": 0.71,
+    "value": 15.62,
+    "change": 0.07,
+    "change_pct": 0.45,
     "level": "正常",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "live"
   }
 }
